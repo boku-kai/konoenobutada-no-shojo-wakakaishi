@@ -1,0 +1,31 @@
+{
+ "id": "w162",
+ "repo": "konoenobutada-no-shojo-wakakaishi",
+ "repository": "https://github.com/boku-kai/konoenobutada-no-shojo-wakakaishi",
+ "title": "近衛信尹の書状・和歌懐紙",
+ "writer": "近衛信尹",
+ "script": "",
+ "era": "安土桃山",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E8%BF%91%E8%A1%9B%E4%BF%A1%E5%B0%B9%EF%BC%88%E4%BF%A1%E8%BC%94%E3%83%BB%E4%BF%A1%E5%9F%BA%EF%BC%89%E3%81%AE%E8%8A%B1%E6%8A%BC.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%E8%BF%91%E8%A1%9B%E4%BF%A1%E5%B0%B9%EF%BC%88%E4%BF%A1%E8%BC%94%E3%83%BB%E4%BF%A1%E5%9F%BA%EF%BC%89%E3%81%AE%E8%8A%B1%E6%8A%BC.png",
+   "width": 611,
+   "height": 827,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "『新納文書』",
+   "description": "『新納文書』より",
+   "date": "（天正１０年）１１月２６日"
+  }
+ ],
+ "books": []
+}
